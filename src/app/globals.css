@@ -41,7 +41,7 @@ body{
 #landing{
   height:100vh;display:flex;align-items:center;justify-content:center;
   /* ĐƯỜNG DẪN */
-  background:url("/IMG_4744.jpg") center/cover no-repeat;
+  background:url("/IMG_4744.JPG") center/cover no-repeat;
   position:relative;overflow:hidden;
 }
 #landing::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,0.38);}
